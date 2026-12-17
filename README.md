@@ -1,8 +1,8 @@
 # lore-pixel
 
-Lore Pixel is the typeface on my site, [spencer-lore-website.lidel-dev.workers.dev](https://spencer-lore-website.lidel-dev.workers.dev). Every letter
-is drawn as a small grid of `#` and `.` in a text file, and a script turns the grids into an
-OpenType font.
+Lore Pixel is a pixel typeface I drew for an earlier, pixel-art version of my site. Every
+letter is drawn as a small grid of `#` and `.` in a text file, and a script turns the grids
+into an OpenType font.
 
 ![Lore Pixel](specimen.svg)
 

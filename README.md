@@ -1,8 +1,10 @@
-# lore-pixel
+# pixel-font-builder
 
-Lore Pixel is a pixel typeface I drew for an earlier, pixel-art version of my site. Every
-letter is drawn as a small grid of `#` and `.` in a text file, and a script turns the grids
-into an OpenType font.
+Builds a pixel typeface from text. Every letter is drawn as a small grid of `#` and `.` in a
+text file, and a script turns the grids into an OpenType font.
+
+The typeface in this repo is Lore Pixel, which I drew for an earlier, pixel-art version of my
+site. Swap the grids and the same script builds yours.
 
 ![Lore Pixel](specimen.svg)
 

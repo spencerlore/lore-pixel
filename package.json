@@ -1,5 +1,5 @@
 {
-  "name": "lore-pixel",
+  "name": "pixel-font-builder",
   "version": "0.1.0",
   "description": "A pixel typeface drawn as text grids and built into an OpenType font.",
   "type": "module",

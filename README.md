@@ -1,6 +1,6 @@
 # lore-pixel
 
-Lore Pixel is the typeface on my site, [spencer-lore.ai](https://spencer-lore.ai). Every letter
+Lore Pixel is the typeface on my site, [spencer-lore-website.lidel-dev.workers.dev](https://spencer-lore-website.lidel-dev.workers.dev). Every letter
 is drawn as a small grid of `#` and `.` in a text file, and a script turns the grids into an
 OpenType font.
 
